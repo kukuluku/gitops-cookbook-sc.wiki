@@ -7,6 +7,7 @@ Welcome to the gitops-cookbook-sc wiki!
 7. argoCD<br>
 
 <br>
+
 # ETC.
 ## kustomize vs helm
 특징 | Kustomize | Helm
