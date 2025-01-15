@@ -4,7 +4,7 @@ Welcome to the gitops-cookbook-sc wiki!
 [4. kustomize](https://github.com/kukuluku/gitops-cookbook-sc/wiki/4.-kustomize)<br>
 [5. helm](https://github.com/kukuluku/gitops-cookbook-sc/wiki/5.-helm)<br>
 [6. tekton](https://github.com/kukuluku/gitops-cookbook-sc/wiki/6.-tekton)<br>
-7. argoCD<br>
+[7. argoCD](https://github.com/kukuluku/gitops-cookbook-sc/wiki/7.-Argo-CD)<br>
 
 <br>
 
